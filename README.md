@@ -10,7 +10,7 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=GalaxyNoxus&theme=transparent&ring=0d47a1&fire=4d9fff&currStreakLabel=4d9fff&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&border=0d47a1" />
+<img src="./profile/streak.svg" alt="GitHub Streak" />
 
 <br><br>
 
